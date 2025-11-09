@@ -1,0 +1,58 @@
+<mxfile host="65bd71144e">
+    <diagram id="FJh-UC1gh7RlYrs9mb9B" name="Page-1">
+        <mxGraphModel dx="468" dy="940" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="Mahasiswa/i tidak terbiasa dengan lingkungan kampus" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FF4747;" parent="1" vertex="1">
+                    <mxGeometry x="210" y="180" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="Karena belum mengenal jauh tentang kampus" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" parent="1" vertex="1">
+                    <mxGeometry x="210" y="280" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="Karena baru lulus SMA, butuh penyesuaian" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" parent="1" vertex="1">
+                    <mxGeometry x="210" y="370" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="Terkadang ketika ada tugas mahasiswa/i lupa mengerjakannya" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FF4747;" parent="1" vertex="1">
+                    <mxGeometry x="375" y="180" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="Mahasiswa/i tidak mengetahui kegiatan apa harus dilakukan" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#FF4747;" parent="1" vertex="1">
+                    <mxGeometry x="540" y="180" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="Karena lupa kalau ada tugas" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="375" y="280" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="Tidak ada yang mengingatkan kalau ada tugas" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="375" y="370" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="Karena jadwalnya bersamaan dengan kegiatan lain" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="540" y="280" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="Karena jadwalnya bersamaan dengan kegiatan lain" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="540" y="370" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="Karena terlalu banyak kegiatan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="540" y="460" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="Karena tidak ada jadwal&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="540" y="550" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="Mereka tidak menulis tugas yang harus di kerjakan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFB83F;" vertex="1" parent="1">
+                    <mxGeometry x="375" y="460" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="Butuh penyesuaian bagi mahasiswa baru&amp;nbsp;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00CC66;" vertex="1" parent="1">
+                    <mxGeometry x="210" y="460" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="Mahasiswa/i membutuhkan notifikasi untuk mengingatkan mereka" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00CC66;" vertex="1" parent="1">
+                    <mxGeometry x="375" y="550" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="Semua kegiatan yang akan di lakukan harus di catat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00CC66;" vertex="1" parent="1">
+                    <mxGeometry x="540" y="640" width="120" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="Mahasiswa/i harus tau kegiatan yang akan di lakukan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#00CC66;" vertex="1" parent="1">
+                    <mxGeometry x="210" y="550" width="120" height="70" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
